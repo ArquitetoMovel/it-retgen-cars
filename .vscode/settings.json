@@ -1,7 +1,10 @@
 {
     "cSpell.words": [
+        "ainvoke",
+        "asyncio",
         "dotenv",
         "fwrite",
-        "OPENAI"
+        "OPENAI",
+        "retgen"
     ]
 }
